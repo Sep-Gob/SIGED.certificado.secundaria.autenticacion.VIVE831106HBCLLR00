@@ -1,0 +1,2 @@
+# SIGED.certificado.secundaria.autenticacion.VIVE831106HBCLLR00
+VIVE831106HBCLLR00
